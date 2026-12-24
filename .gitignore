@@ -1,0 +1,20 @@
+# Safety net: ignore everything, then allow only the app's own files by name.
+# A certificate or a backup file dropped in here can never be added by accident.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!app.css
+!sw.js
+!manifest.webmanifest
+!js/
+!js/app.js
+!js/core.js
+!js/data.js
+!js/quiz.js
+!js/store.js
+!icons/
+!icons/icon-180.png
+!icons/icon-192.png
+!icons/icon-512.png
